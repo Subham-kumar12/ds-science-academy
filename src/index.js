@@ -1,6 +1,13 @@
 import React, { useState } from 'react';
 import ReactDOM from 'react-dom/client';
 import './App.css';
+import avadheshsharma from './images/avadheshsharma.png.webp';
+import sagarsharma from './images/sagarsharma.webp';
+import umeshkumar from './images/umeshkumar.webp';
+import vijaysharma from './images/vijaysharma.webp';
+import logo from './images/LOGO_1771930653497.webp';
+//import heroImage from './images/hero-image.jpg';
+
 
 function App() {
     const [formData, setFormData] = useState({
@@ -31,7 +38,7 @@ function App() {
             <nav className="navbar">
                 <div className="navbar-container">
                     <div className="logo">
-                        <img src="dsscience-academy\src\images\LOGO_1771930653497.webp" alt="DS Science Academy" />
+                        <img src={logo} alt="logo" />
                     </div>
                     <ul className="nav-links">
                         <li><a href="#home">Home</a></li>
@@ -177,35 +184,43 @@ function App() {
                     <h2 className="section-title">Our Expert Team</h2>
                     <div className="team-grid">
                         <div className="team-card">
-                            <div className="team-card-header">👨‍🎓</div>
+                            <div className="team-card-header">
+                             <img src={umeshkumar} alt="Er. Umesh Kumar Sharma" />
+                            </div>
                             <div className="team-card-content">
-                                <h3>Dr. Rajesh Kumar</h3>
-                                <p>Physics Expert</p>
-                                <p style={{fontSize: '0.9rem', marginTop: '0.5rem'}}>Ex-IIT Delhi, 15+ years experience</p>
+                                <h3>Er. Umesh Kumar Sharma</h3>
+                                
+                                <p style={{fontSize: '0.9rem', marginTop: '0.5rem'}}>Founder Director</p>
                             </div>
                         </div>
                         <div className="team-card">
-                            <div className="team-card-header">👩‍🎓</div>
+                            <div className="team-card-header">
+                             <img src={vijaysharma} alt="Vijay sharma" />
+                            </div>
                             <div className="team-card-content">
-                                <h3>Dr. Priya Singh</h3>
-                                <p>Chemistry Expert</p>
-                                <p style={{fontSize: '0.9rem', marginTop: '0.5rem'}}>Ex-NIT Allahabad, 12+ years experience</p>
+                                <h3>Vijay Sharma</h3>
+                                
+                                <p style={{fontSize: '0.9rem', marginTop: '0.5rem'}}>Academic Director</p>
                             </div>
                         </div>
                         <div className="team-card">
-                            <div className="team-card-header">👨‍🏫</div>
+                            <div className="team-card-header">
+                             <img src={avadheshsharma} alt="Avadhesh Kumar sharma" />
+                            </div>
                             <div className="team-card-content">
-                                <h3>Prof. Amit Patel</h3>
-                                <p>Mathematics Expert</p>
-                                <p style={{fontSize: '0.9rem', marginTop: '0.5rem'}}>20+ years in competitive exams</p>
+                                <h3>Avadhesh Sharma</h3>
+                                
+                                <p style={{fontSize: '0.9rem', marginTop: '0.5rem'}}>Chief Managing Director</p>
                             </div>
                         </div>
                         <div className="team-card">
-                            <div className="team-card-header">👩‍🏫</div>
+                            <div className="team-card-header">
+                             <img src={sagarsharma} alt="Sagar sharma" />
+                            </div>
                             <div className="team-card-content">
-                                <h3>Ms. Deepa Sharma</h3>
-                                <p>Biology Expert</p>
-                                <p style={{fontSize: '0.9rem', marginTop: '0.5rem'}}>NEET coaching specialist, 10+ years</p>
+                                <h3>Sagar Sharma</h3>
+                                
+                                <p style={{fontSize: '0.9rem', marginTop: '0.5rem'}}>Managing Director</p>
                             </div>
                         </div>
                     </div>
